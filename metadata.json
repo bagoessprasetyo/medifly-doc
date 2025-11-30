@@ -1,0 +1,5 @@
+{
+  "name": "Medifly AI Doctor",
+  "description": "An AI-native healthcare platform providing medical intake, symptom analysis, probabilistic diagnosis, and SOAP notes.",
+  "requestFramePermissions": []
+}
